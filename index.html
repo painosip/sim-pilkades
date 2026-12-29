@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <!-- Pengaturan layar mobile agar pas dan tidak bisa di-zoom sembarangan -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  
+  <!-- UBAH: Judul aplikasi Anda -->
+  <title>Nama Aplikasi Anda</title>
+  
+  <!-- UBAH: Warna bilah atas (status bar) di HP Android (kode warna HEX) -->
+  <meta name="theme-color" content="#0f766e">
+  
+  <!-- Pengaturan agar berjalan layar penuh seperti aplikasi mobile -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Nama Pendek">
+  
+  <!-- Menghubungkan ke file identitas aplikasi & ikon -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="ikon-192.png">
+  <link rel="icon" type="image/png" href="ikon-192.png">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      height: 100dvh; /* Menyesuaikan tinggi layar HP secara dinamis */
+      overflow: hidden;
+      background-color: #ffffff;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- UBAH: Ganti isi src="..." dengan link /exec Web App Google Apps Script Anda -->
+  <iframe 
+    src="https://script.google.com/macros/s/AKfycbwUW7BJ0LhLYoyO7YhjtSdEGy0ukqVDD6pDDUCPYw2Bs56vkrS5W_d5SY_Supz6APiY/exec" 
+    allow="camera; microphone; geolocation; clipboard-read; clipboard-write"
+    title="Aplikasi Web">
+  </iframe>
+
+</body>
+</html>
